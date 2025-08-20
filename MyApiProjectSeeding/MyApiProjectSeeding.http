@@ -1,0 +1,6 @@
+@MyApiProjectSeeding_HostAddress = http://localhost:5092
+
+GET {{MyApiProjectSeeding_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
